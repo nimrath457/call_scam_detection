@@ -1,0 +1,4 @@
+# Local secrets. Never commit or share this file.
+HINDSIGHT_API_KEY=hsk_97e897b9391784a58e139df56dc607b3_644ec809817550fd
+# Scrambles caller numbers. Keep it the same forever, or earlier number reports stop matching.
+NUMBER_SECRET=1019fc79c24a38413902e573f33d56d4135c74f930a0d80138cb618891c88702
